@@ -15,5 +15,6 @@
   "bugs": {
     "url": "https://github.com/Hashiniajithkumara/nodejs-lab03/issues"
   },
-  "homepage": "https://github.com/Hashiniajithkumara/nodejs-lab03#readme"
+  "homepage": "https://github.com/Hashiniajithkumara/nodejs-lab03#readme",
+  "keywords": []
 }
